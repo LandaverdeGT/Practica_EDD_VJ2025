@@ -1,0 +1,11 @@
+{
+  "vuelo": "A100",
+  "numero_de_registro": "N12345",
+  "modelo": "Boeing 737",
+  "fabricante": "Boeing",
+  "ano_fabricacion": 2015,
+  "capacidad": 180,
+  "peso_max_despegue": 79000,
+  "aerolinea": "AirlineX",
+  "estado": "Disponible"
+}
